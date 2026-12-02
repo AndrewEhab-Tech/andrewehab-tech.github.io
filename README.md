@@ -1,6 +1,6 @@
-# Andrew Ehab — Full-Stack Software Engineer Portfolio
+# Andrew Ehab — Full Stack Developer | Cloud, DevSecOps & Application Support
 
-Live Production Portfolio website for **Andrew Ehab**, Egyptian Full-Stack Software Engineer specializing in Laravel, PHP, React, Node.js, and AWS Cloud Architecture.
+Live Production Portfolio website for **Andrew Ehab**, Egyptian Full Stack Developer specializing in Cloud, DevSecOps & Application Support, Laravel, PHP, React, Node.js, and AWS Cloud Architecture.
 
 ## 🚀 Live Demo
 - **URL**: [https://andrewehab-tech.github.io](https://andrewehab-tech.github.io)

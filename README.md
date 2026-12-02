@@ -8,7 +8,7 @@ Live Production Portfolio website for **Andrew Ehab**, Egyptian Full-Stack Softw
 ## 🛠️ Tech Stack & Features
 - **Frontend & UI**: Tailwind CSS, Vanilla JS, Glassmorphism, Micro-animations, Day/Night mode.
 - **Backend & APIs**: Laravel, PHP, Node.js, Express, REST APIs, WebSockets.
-- **Cloud & DevOps**: AWS (2x Certified), Docker, CI/CD GitHub Actions.
+- **Cloud & DevOps**: AWS (3x Certified), Docker, CI/CD GitHub Actions.
 - **Design & Assets**: Official Brand SVGs, Interactive Infographic Lightbox, Direct CV Download.
 
 ---
